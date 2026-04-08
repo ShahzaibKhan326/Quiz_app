@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Quiz App</title>
+
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="signup">
+    <h2>Signup</h2>
+    <input id="name" placeholder="Name"><br>
+    <input id="email" placeholder="Email"><br>
+    <input id="password" placeholder="Password"><br>
+    <button onclick="signup()">Signup</button>
+    <p onclick="showSection('login')">Already have account? Login</p>
+</div>
+
+<div id="login" style="display:none;">
+    <h2>Login</h2>
+    <input id="loginEmail" placeholder="Email"><br>
+    <input id="loginPassword" placeholder="Password"><br>
+    <button onclick="login()">Login</button>
+</div>
+
+<div id="dashboard" style="display:none;">
+    <h2>Welcome <span id="username"></span></h2>
+    <button onclick="startQuiz()">Start Quiz</button>
+    <button onclick="logout()">Logout</button>
+</div>
+
+<div id="quiz" style="display:none;">
+    <h3 id="question"></h3>
+
+    <input type="radio" name="ans" value="1" onclick="enableBtn()"> <span id="opt1"></span><br>
+    <input type="radio" name="ans" value="2" onclick="enableBtn()"> <span id="opt2"></span><br>
+    <input type="radio" name="ans" value="3" onclick="enableBtn()"> <span id="opt3"></span><br>
+
+    <button id="nextBtn" onclick="nextQuestion()" disabled>Next</button>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
